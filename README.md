@@ -135,6 +135,7 @@ Here, ' means NOT, adjacency means AND, and + means OR. The destination register
 | 11 | R3 | 1001 | 1001 |
 
 Note: These are sample test values. Record the actual values observed during simulation or hardware testing.
+
 **8.4 Result**
 A 4-to-1 multiplexer-based bus system was designed. The selection lines select one of four source registers, and its 4-bit data is transferred through the common bus to the destination register when loading is enabled.
 # 9. Conclusion
