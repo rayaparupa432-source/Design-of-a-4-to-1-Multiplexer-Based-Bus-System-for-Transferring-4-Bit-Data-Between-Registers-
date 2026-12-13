@@ -27,6 +27,7 @@ To design a 4-to-1 multiplexer-based bus system for transferring 4-bit data betw
 - Two selection lines: S1 and S0.
 - One 4-bit destination register RD, a clock pulse and a load-enable signal.
 - Digital logic simulator such as Logisim Evolution, or equivalent digital logic components.
+
 **1.3 Theory**
 
 A multiplexer (MUX) is a combinational circuit that selects one of several input signals and forwards the selected input to asingle output. Four 4-bit source registers share a common 4-bit bus. The two selection lines select one source register at a time.
