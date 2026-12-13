@@ -145,6 +145,7 @@ While ideal for small register sets, pure multiplexer-based bus architectures re
 **9.3 Future Enhancements** 
 - Scaling the bus width from 4-bit to 8-bit, 16-bit, or 32-bit parallel data paths. 
 - Integrating an Arithmetic Logic Unit (ALU) and control unit to build a complete basic CPU datapath. 
+
 **9.4 GitHub Link-**   https://github.com/rayaparupa432-source/Design-of-a-4-to-1-Multiplexer-Based-Bus-System-for-Transferring-4-Bit-Data-Between-Registers-
 # 10. References 
 1. M. M. Mano, Computer System Architecture, 3rd ed. Upper Saddle River, NJ, USA: Pearson Education, 1993, pp. 93–99. 
