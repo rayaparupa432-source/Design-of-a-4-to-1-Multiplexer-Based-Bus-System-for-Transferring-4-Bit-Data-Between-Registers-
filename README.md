@@ -93,10 +93,12 @@ GATE-LEVEL LOGIC CIRCUIT FOR ONE BIT OF A 4-to-1 MUX
 
 The OR gate combines all four product terms to produce the selected output bit B[i].
 Repeat this one-bit circuit for i = 3, 2, 1 and 0 to form the 4-bit bus.
+
 **7.2 Logic Equation**
 For each bit position i = 0, 1, 2, 3:
 B[i] = (S1' S0' R0[i]) + (S1' S0 R1[i])+ (S1 S0' R2[i]) + (S1 S0 R3[i])
 Here, ' means NOT, adjacency means AND, and + means OR. The destination register loads RD ← B when load-enable is active on the active clock edge.
+
 **7.3 Procedure**
 1. Create four 4-bit source registers and one 4-bit destination register.
 2. Connect the corresponding bits of the four source registers to four 4-to-1 multiplexers.
